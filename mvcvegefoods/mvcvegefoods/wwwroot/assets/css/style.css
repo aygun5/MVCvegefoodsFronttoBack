@@ -1,0 +1,306 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.5;
+  height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topNav {
+  background: #6bbd44;
+  color: #fff;
+  font-size: 14px;
+  padding: 8px 0;
+}
+
+.topNav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.topNav i {
+  margin-right: 6px;
+}
+
+.topLeft,
+.topCenter,
+.topRight {
+  flex: 1;
+}
+
+.topCenter {
+  text-align: center;
+}
+
+.topRight {
+  text-align: right;
+}
+
+.navBar {
+  background: #fff;
+  border-bottom: 2px solid #f1f1f1;
+  padding: 15px 0;
+}
+
+.iconSide a {
+  font-size: 24px;
+  font-weight: bold;
+  color: #6bbd44;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.menu ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu ul li a:hover {
+  color: #6bbd44;
+}
+
+
+.menu > a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+}
+
+.menu > a i {
+  margin-right: 5px;
+}
+
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .topLeft,
+  .topCenter,
+  .topRight {
+    text-align: center;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .menu ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+ .home {
+  position: relative;
+  background-image: url(https://preview.colorlib.com/theme/vegefoods/images/bg_2.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  height: 80vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.home::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.4); 
+  z-index: 1;
+}
+.home .container {
+  position: relative;
+  z-index: 2;
+}
+
+.home .row {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.home .row h1 {
+  font-size: 120px;
+  color: #fff;
+  line-height: 1.3;
+  font-weight: 400;
+  font-family: "Amatic SC", cursive;
+}
+ .home .row span{
+    font-weight: 300;
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    display: inline-block;
+    color: #fff;
+}
+ .home .row a{
+    background: #82ae46;
+    border: 1px solid #82ae46;
+    color: #fff;
+    border-radius: 20px;
+    padding: 10px;
+ }
+
+.footer {
+  background: #f7f7f7;
+  padding: 40px 0 20px; 
+  color: #333;
+}
+
+.footerRow {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px; 
+}
+
+.footerCol {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footerCol h3 {
+  margin-bottom: 15px; 
+  font-size: 18px;
+}
+
+.footerCol p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px; 
+  line-height: 1.6;
+}
+
+
+.footerCol ul {
+  list-style: none;
+}
+
+.footerCol ul li {
+  margin-bottom: 8px; 
+  font-size: 14px;
+}
+
+.footerCol ul li a {
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+}
+
+.footerCol ul li a:hover {
+  color: #6bbd44;
+}
+
+
+.contact li {
+  display: flex;
+  gap: 8px; 
+  align-items: flex-start;
+}
+
+.contact i {
+  color: #6bbd44;
+  margin-top: 3px;
+}
+
+
+.socials {
+  display: flex;
+  gap: 8px; 
+}
+
+.socials a {
+  width: 35px;  
+  height: 35px;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #333;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  background: #6bbd44;
+  color: #fff;
+}
+
+
+.footerBottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #666;
+}
+
+.footerBottom span {
+  color: #6bbd44;
+  font-weight: 500;
+}
+
+.footerBottom i {
+  color: red;
+}
+
+@media (max-width: 768px) {
+  .footerRow {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .contact li {
+    justify-content: center;
+  }
+
+  .socials {
+    justify-content: center;
+  }
+}
